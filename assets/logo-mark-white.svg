@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 88" fill="none" role="img" aria-label="ветер">
+  <defs>
+    <clipPath id="left-clip-w">
+      <path d="M0 0H54C51 24 44 50 44 78V88H0Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#left-clip-w)">
+    <path d="M56 54C44 28 28 14 8 14" stroke="#F2EFE9" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M52 69C40 43 26 29 8 29" stroke="#F2EFE9" stroke-width="8" stroke-linecap="butt"/>
+    <path d="M46 84C36 58 24 44 8 44" stroke="#F2EFE9" stroke-width="8" stroke-linecap="butt"/>
+  </g>
+  <path d="M44 80A68 68 0 0 1 112 12" stroke="#F2EFE9" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M59 80A53 53 0 0 1 112 27" stroke="#F2EFE9" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M74 80A38 38 0 0 1 112 42" stroke="#F2EFE9" stroke-width="8" stroke-linecap="butt"/>
+  <circle cx="96" cy="70" r="6" fill="#C86446"/>
+</svg>
