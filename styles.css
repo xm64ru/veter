@@ -341,7 +341,7 @@ textarea {
 
 .mark-dot {
   opacity: 0;
-  transform-origin: 96px 70px;
+  transform-origin: 96px 74px;
   animation: popDot 0.5s var(--ease-flow) 0.65s forwards;
 }
 

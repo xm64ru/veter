@@ -18,7 +18,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="ветер — на главную">
-        <img src="./assets/logo-mark.svg" alt="" class="brand-mark" width="40" height="30" />
+        <img src="./assets/logo-mark.svg" alt="" class="brand-mark" width="40" height="32" />
         <span class="brand-text">
           <span class="brand-name">ветер</span>
           <span class="brand-sub">студия дизайна</span>
@@ -72,23 +72,24 @@
 
         <div class="hero-visual reveal" aria-hidden="true">
           <div class="hero-card">
-            <svg viewBox="0 0 120 88" fill="none" class="hero-mark-svg">
+            <svg viewBox="0 0 120 96" fill="none" class="hero-mark-svg">
               <defs>
-                <clipPath id="hero-left-clip">
-                  <path d="M0 0H54C51 24 44 50 44 78V88H0Z"/>
-                </clipPath>
+                <mask id="hero-left-mask">
+                  <rect width="120" height="96" fill="white"/>
+                  <circle cx="112" cy="84" r="69" fill="black"/>
+                </mask>
               </defs>
-              <g clip-path="url(#hero-left-clip)" class="mark-group-left">
-                <path class="arc arc-1" d="M56 54C44 28 28 14 8 14" stroke="#F2EFE9" stroke-width="7.5"/>
-                <path class="arc arc-2" d="M52 69C40 43 26 29 8 29" stroke="#F2EFE9" stroke-width="7.5"/>
-                <path class="arc arc-3" d="M46 84C36 58 24 44 8 44" stroke="#F2EFE9" stroke-width="7.5"/>
+              <g mask="url(#hero-left-mask)" class="mark-group-left">
+                <path class="arc arc-1" d="M8 16A68 68 0 0 1 76 84" stroke="#F2EFE9" stroke-width="8"/>
+                <path class="arc arc-2" d="M8 31A53 53 0 0 1 61 84" stroke="#F2EFE9" stroke-width="8"/>
+                <path class="arc arc-3" d="M8 46A38 38 0 0 1 46 84" stroke="#F2EFE9" stroke-width="8"/>
               </g>
               <g class="mark-group-right">
-                <path class="arc arc-4" d="M44 80A68 68 0 0 1 112 12" stroke="#F2EFE9" stroke-width="7.5"/>
-                <path class="arc arc-5" d="M59 80A53 53 0 0 1 112 27" stroke="#F2EFE9" stroke-width="7.5"/>
-                <path class="arc arc-6" d="M74 80A38 38 0 0 1 112 42" stroke="#F2EFE9" stroke-width="7.5"/>
+                <path class="arc arc-4" d="M44 84A68 68 0 0 1 112 16" stroke="#F2EFE9" stroke-width="8"/>
+                <path class="arc arc-5" d="M59 84A53 53 0 0 1 112 31" stroke="#F2EFE9" stroke-width="8"/>
+                <path class="arc arc-6" d="M74 84A38 38 0 0 1 112 46" stroke="#F2EFE9" stroke-width="8"/>
               </g>
-              <circle class="mark-dot" cx="96" cy="70" r="6" fill="#C86446"/>
+              <circle class="mark-dot" cx="96" cy="74" r="6" fill="#C86446"/>
             </svg>
             <div class="hero-card-meta">
               <span>веб-дизайн · сайты · нейминг</span>
@@ -313,7 +314,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <a href="#top" class="brand brand-footer">
-        <img src="./assets/logo-mark.svg" alt="" class="brand-mark" width="34" height="25" />
+        <img src="./assets/logo-mark.svg" alt="" class="brand-mark" width="34" height="27" />
         <span class="brand-name">ветер</span>
       </a>
       <p class="footer-meta">веб-дизайн · сайты · нейминг</p>
